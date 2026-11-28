@@ -1,0 +1,68 @@
+body {
+    width: fit-content;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f3f0fa;
+    font-family: system-ui, sans-serif;
+}
+
+.options-panel {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 16px;
+    padding: 12px 18px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+}
+
+.size-picker,
+.color-picker {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.size-picker input {
+    width: 200px;
+    cursor: pointer;
+}
+
+.color-picker input {
+    cursor: pointer;
+}
+
+.drawing-area {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.tools-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 12px;
+    background-color: #ffffff;
+    border: 2px solid #000000;
+}
+
+.tool-btn {
+    width: 52px;
+    height: 52px;
+    font-size: 20px;
+    font-weight: 600;
+    background-color: #e3f2fd;
+    cursor: pointer;
+}
+
+.tool-btn.active {
+    background-color: #1e88e5;
+    color: #ffffff;
+}
+
+canvas {
+    border: 2px solid #000000;
+    background-color: #ffffff;
+    cursor: crosshair;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="eng">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Document for drawning</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="options-panel">
+        <div class="size-picker">
+            <label for="size">Size</label>
+            <input type="range" id="size" min="1" max="50" value="5">
+        </div>
+        <div class="color-picker">
+            <label for="color">Color</label>
+            <input type="color" id="color" value="#000000">
+        </div>
+    </div>
+
+    <div class="drawing-area">
+        <div class="tools-panel">
+            <button type="button" id="draw-btn" class="tool-btn" title="Draw mode">D</button>
+            <button type="button" id="erase-btn" class="tool-btn" title="Erase mode">E</button>
+            <button type="button" id="undo-btn" class="tool-btn" title="Undo">↺</button>
+            <button type="button" id="clean-btn" class="tool-btn" title="Clean">C</button>
+        </div>
+        <canvas id="canvas" width="900" height="500"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
